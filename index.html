@@ -3,124 +3,65 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>오피스앱랩 (Office App Lab) · Paperless</title>
-<meta name="description" content="오피스앱랩이 만드는 안드로이드 서류 앱 Paperless. PDF와 그림에 펜으로 필기하고, 두 문서 비교·페이지 정리·개인정보 지우기까지.">
+<title>오피스앱랩 (Office App Lab)</title>
+<meta name="description" content="오피스앱랩은 사무실에서 매일 쓰는 앱을 만듭니다. 바탕화면 메모 싱크메모와 PDF 필기 앱 Paperless를 소개합니다.">
+<meta property="og:title" content="오피스앱랩 (Office App Lab)">
+<meta property="og:description" content="오피스앱랩은 사무실에서 매일 쓰는 앱을 만듭니다. 바탕화면 메모 싱크메모와 PDF 필기 앱 Paperless를 소개합니다.">
+<meta property="og:image" content="https://kangcta.github.io/images/feature.png">
 <link rel="icon" href="favicon.ico">
 <link rel="icon" type="image/svg+xml" href="images/logo.svg">
 <link rel="apple-touch-icon" href="images/logo-192.png">
-<style>
-  :root { --ink:#1f2937; --sub:#6b7280; --line:#e5e7eb; --accent:#2563eb; --bg:#f8fafc; }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:-apple-system,"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif; color:var(--ink); line-height:1.7; background:#fff; }
-  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
-  header { border-bottom:1px solid var(--line); }
-  header .wrap { display:flex; align-items:center; justify-content:space-between; height:60px; }
-  .brand { font-weight:700; font-size:18px; display:flex; align-items:center; gap:10px; }
-  .brand img { border-radius:7px; }
-  .brand small { color:var(--sub); font-weight:400; margin-left:6px; }
-  nav a { color:var(--sub); text-decoration:none; margin-left:18px; font-size:15px; }
-  nav a:hover { color:var(--accent); }
-  .hero { background:var(--bg); padding:56px 0; }
-  .hero .wrap { display:flex; gap:32px; align-items:center; flex-wrap:wrap; }
-  .hero img.icon { width:120px; height:120px; border-radius:26px; box-shadow:0 4px 16px rgba(0,0,0,.12); }
-  .hero h1 { margin:0 0 8px; font-size:32px; }
-  .hero p { margin:0; color:var(--sub); font-size:17px; max-width:560px; }
-  .badge { display:inline-block; margin-top:18px; padding:10px 18px; border-radius:8px; background:var(--ink); color:#fff; text-decoration:none; font-size:15px; }
-  section { padding:48px 0; border-bottom:1px solid var(--line); }
-  h2 { font-size:24px; margin:0 0 20px; }
-  .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; }
-  .card { border:1px solid var(--line); border-radius:12px; padding:18px 20px; }
-  .card h3 { margin:0 0 6px; font-size:17px; }
-  .card p { margin:0; color:var(--sub); font-size:15px; }
-  .shots { display:flex; gap:16px; overflow-x:auto; padding-bottom:8px; }
-  .shots img { height:420px; border-radius:12px; border:1px solid var(--line); flex:none; }
-  .price li { margin-bottom:6px; }
-  table.info { border-collapse:collapse; width:100%; font-size:15px; }
-  table.info th, table.info td { text-align:left; padding:9px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
-  table.info th { width:180px; color:var(--sub); font-weight:500; }
-  footer { padding:28px 0 40px; color:var(--sub); font-size:14px; }
-  footer a { color:var(--sub); }
-  @media (max-width:600px) { header .wrap { flex-wrap:wrap; height:auto; padding:10px 20px; gap:4px; } .brand small { display:none; } nav a { margin:0 14px 0 0; font-size:14px; white-space:nowrap; } table.info th { width:110px; } .hero h1 { font-size:26px; } .shots img { height:340px; } }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<header>
-  <div class="wrap">
-    <div class="brand"><img src="images/logo.svg" alt="" width="32" height="32">오피스앱랩<small>Office App Lab</small></div>
-    <nav>
-      <a href="#paperless">Paperless</a>
-      <a href="privacy.html">개인정보처리방침</a>
-      <a href="#company">회사 정보</a>
-    </nav>
-  </div>
-</header>
-
-<div class="hero">
-  <div class="wrap">
-    <img class="icon" src="images/icon.png" alt="Paperless 아이콘">
-    <div>
-      <h1>Paperless</h1>
-      <p>PDF와 그림에 펜으로 바로 필기하고, 두 문서 비교·페이지 정리·개인정보 지우기까지 되는 가벼운 안드로이드 서류 뷰어입니다. 사무실에서 서류를 다루는 분들이 실제로 쓰려고 만들었습니다.</p>
-      <span class="badge">Google Play 출시 준비 중</span>
-    </div>
-  </div>
+<header><div class="in">
+<a class="brand" href="index.html"><img src="images/logo.svg" alt="" width="36" height="36">Office App Lab</a>
+<nav aria-label="메뉴"><a href="thyncmemo.html">싱크메모</a><a href="paperless.html">Paperless</a><a href="index.html#company">회사 정보</a></nav>
+</div></header>
+<main>
+<section class="navy band"><div class="in two">
+<div>
+<h1>사무실에서 매일 하는 일을 덜어 주는 앱</h1>
+<p class="lead sub">오피스앱랩은 메모와 서류처럼 날마다 손이 가는 일을 돕는 앱을 만듭니다.</p>
+<div class="btns"><a class="btn" href="thyncmemo.html">싱크메모 보기</a><a class="btn line" href="paperless.html">Paperless 보기</a></div>
 </div>
+<div class="duo"><img class="shot" src="images/tablet-compare.jpg" width="1500" height="938" alt="Paperless로 태블릿에서 점검표와 영수증을 나란히 놓고 필기한 화면"><img class="phone" src="images/memo-phone.jpg" width="640" height="1303" alt="싱크메모를 휴대폰에서 연 화면"></div>
+</div></section>
 
-<section id="paperless">
-  <div class="wrap">
-    <h2>무엇을 할 수 있나요</h2>
-    <div class="features">
-      <div class="card"><h3>펜으로 바로 필기</h3><p>펜·형광펜·지우개, 도형, 글자 메모와 포스트잇, 도장·서명. 필기는 표준 PDF 주석으로 저장되어 PC에서도 그대로 보입니다.</p></div>
-      <div class="card"><h3>두 문서 비교</h3><p>화면을 둘로 나눠 견적서와 세금계산서처럼 서로 다른 서류, 또는 한 서류의 앞뒤 쪽을 나란히 봅니다.</p></div>
-      <div class="card"><h3>페이지 정리</h3><p>쪽 회전·삭제·순서 바꾸기·나누기, 다른 PDF와 그림 붙이기, 사진을 찍어 반듯하게 펴서 PDF 쪽으로 넣기.</p></div>
-      <div class="card"><h3>개인정보 지우기</h3><p>주민번호·계좌번호 같은 곳을 검게 지우거나 모자이크합니다. 지운 곳의 글자는 파일에서 실제로 없어집니다.</p></div>
-      <div class="card"><h3>찾기와 글자 인식</h3><p>문서 안 글자 찾기. 스캔본은 기기 안에서 글자를 인식(OCR)해 찾기·복사가 되게 합니다.</p></div>
-      <div class="card"><h3>내 저장소 그대로</h3><p>OneDrive, Google 드라이브 등 안드로이드 파일 화면에 보이는 곳을 별도 로그인 없이 씁니다. 광고가 없습니다.</p></div>
-    </div>
-  </div>
-</section>
+<section class="sand band" id="thyncmemo"><div class="in two">
+<div>
+<p class="name"><img src="images/memo-icon.png" alt="" width="68" height="68">싱크메모</p>
+<h2>바탕화면에 붙인 메모를 어디서나 이어서</h2>
+<ul class="ticks"><li>윈도우 바탕화면에 메모를 붙여 두고 봅니다</li><li>구글 아이디로 로그인하면 다른 PC와 웹에서도 같은 메모가 열립니다</li><li>인터넷에서 본 글을 메모로 모아 둡니다</li></ul>
+<div class="btns"><a class="btn" href="thyncmemo.html">자세히 보기</a></div>
+</div>
+<img class="shot" src="images/memo-pc.jpg" width="1600" height="1000" alt="싱크메모에서 메모 목록과 부가세 신고 준비 메모를 연 화면">
+</div></section>
 
-<section>
-  <div class="wrap">
-    <h2>화면</h2>
-    <div class="shots">
-      <img src="images/tablet-ink.jpg" alt="태블릿에서 PDF 필기">
-      <img src="images/phone-ink.jpg" alt="휴대폰에서 PDF 필기">
-      <img src="images/phone-compare.jpg" alt="두 문서 비교">
-      <img src="images/phone-pages.jpg" alt="페이지 합치기·빼기">
-    </div>
-  </div>
-</section>
+<section class="band" id="paperless"><div class="in two flip">
+<div>
+<p class="name"><img src="images/icon.png" alt="" width="68" height="68">Paperless</p>
+<h2>종이에 쓰듯 PDF에 바로 필기</h2>
+<ul class="ticks"><li>PDF와 사진에 펜과 형광펜으로 표시합니다</li><li>견적서와 세금계산서를 나란히 놓고 비교합니다</li><li>주민번호 같은 개인정보를 파일에서 지웁니다</li></ul>
+<div class="btns"><a class="btn" href="paperless.html">자세히 보기</a></div>
+</div>
+<div class="two" style="grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:500px;margin-inline:auto"><img class="phone" src="images/phone-ink.jpg" width="540" height="1325" alt="휴대폰에서 PDF에 형광펜과 체크 표시를 한 화면"><img class="phone" src="images/phone-compare.jpg" width="540" height="1325" alt="견적서와 세금계산서를 나란히 비교하는 화면"></div>
+</div></section>
 
-<section>
-  <div class="wrap">
-    <h2>가격</h2>
-    <ul class="price">
-      <li>설치하고 14일 동안 모든 기능을 무료로 씁니다.</li>
-      <li>그 뒤에도 보기·필기·저장·찾기·공유·인쇄·양식 채우기 같은 기본 기능은 계속 무료입니다.</li>
-      <li>두 문서 보기, 페이지 정리, 개인정보 지우기, 글자 인식, 도장 등은 "전체 기능"을 한 번(3,000원) 결제하면 계속 씁니다. 매달 내는 돈은 없습니다.</li>
-    </ul>
-    <p>문서와 필기, 사진은 기기 밖으로 보내지 않습니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 보세요.</p>
-  </div>
-</section>
-
-<section id="company">
-  <div class="wrap">
-    <h2>회사 정보</h2>
-    <table class="info">
-      <tr><th>상호</th><td>오피스앱랩 (Office App Lab)</td></tr>
-      <tr><th>대표자</th><td>강동균</td></tr>
-      <tr><th>사업자등록번호</th><td>268-24-02430</td></tr>
-      <tr><th>통신판매업 신고번호</th><td>제 2026-서울송파-3352 호</td></tr>
-      <tr><th>문의</th><td><a href="mailto:kangcta@gmail.com">kangcta@gmail.com</a></td></tr>
-    </table>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">© 2026 오피스앱랩 (Office App Lab). · <a href="privacy.html">개인정보처리방침</a></div>
-</footer>
-
+<section class="sand band" id="company"><div class="in two">
+<div><h2>회사 정보</h2><p class="lead sub">앱을 쓰다가 궁금한 점이나 불편한 점이 있으면 메일로 알려 주세요.</p></div>
+<dl class="info">
+<dt>상호</dt><dd>오피스앱랩 (Office App Lab)</dd>
+<dt>대표자</dt><dd>강동균</dd>
+<dt>사업자등록번호</dt><dd>268-24-02430</dd>
+<dt>통신판매업 신고번호</dt><dd>제 2026-서울송파-3352 호</dd>
+<dt>문의</dt><dd><a href="mailto:kangcta@gmail.com">kangcta@gmail.com</a></dd>
+</dl>
+</div></section>
+</main>
+<footer><div class="in">
+<span>© 2026 오피스앱랩 (Office App Lab)</span>
+<span><a href="https://memo.officeapplab.com/privacy.html">싱크메모 개인정보처리방침</a><a href="privacy.html">Paperless 개인정보처리방침</a></span>
+</div></footer>
 </body>
 </html>
