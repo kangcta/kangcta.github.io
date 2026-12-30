@@ -106,6 +106,8 @@ figure+figure,figure+.tip{margin-top:32px}
 .two+figure{margin-top:52px}
 .lead+figure{margin-top:36px}
 figcaption{font-size:15px;color:var(--sub);margin-top:12px}
+.tip+.tip{margin-top:14px}
+.two>div>.tip:first-child{margin-top:0}
 .tip{background:#e8f0f8;border-radius:10px;padding:16px 20px;margin-top:26px}
 .sand .tip{background:#fff}
 .tip.warn{background:#fde9e4}
