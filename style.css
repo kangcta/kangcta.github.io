@@ -118,7 +118,7 @@ kbd{font:inherit;font-size:.88em;font-weight:700;color:var(--ink);background:#ff
 .keys dt{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px}
 .keys dd,.plain dd{color:var(--sub);margin-top:4px}
 .keys+p{margin-top:34px;max-width:44em}
-.ways{margin-top:52px}
+.ways,.two+.pair{margin-top:52px}
 .ways+.keys{margin-top:22px}
 .ways+.keys dt{min-height:40px}
 .ic{fill:var(--navy);flex:none}
