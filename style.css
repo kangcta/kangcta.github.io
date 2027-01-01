@@ -97,7 +97,7 @@ footer a{color:#fff;margin-right:18px;display:inline-block;padding:4px 0}
 .toc{display:block;margin:34px 0 0}
 .toc ol{list-style:none;padding:0;counter-reset:t;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 32px}
 .toc li{counter-increment:t}
-.toc a{display:flex;gap:12px;color:#fff;text-decoration:none;padding:11px 4px;border-bottom:1px solid #ffffff38;font-size:17px;box-shadow:none;border-radius:0}
+.toc a{display:flex;gap:12px;color:#fff;text-decoration:none;padding:11px 4px;border-bottom:1px solid #ffffff38;font-size:17px;white-space:normal;box-shadow:none;border-radius:0}
 .toc a::before{content:counter(t);color:var(--yellow);font-weight:700;min-width:1.4em}
 .toc a:hover{background:var(--deep)}
 h2 .no{display:inline-block;color:var(--navy);margin-right:.45em}
